@@ -22,3 +22,20 @@
          4. delete event 
    - enlarge card
    - box to search meetups (based on tags)
+
+## Sample assets:
+Summary Card - 1
+
+![](https://lh3.googleusercontent.com/5OhoQbLc348u9-cigS94euwl1JtLA01U5bZ7VzFU3M5FXdsPDQStYQjMxrCIK7VtZFJF2aBjHwD503Q=w1440-h826)
+
+Summary Card - 2
+
+![](https://lh4.googleusercontent.com/K8t1of23Ld_pXyY49vXt1OVm48kh40rge7SVd72L71Fw1Cgc6Q71DCAOm2xRX8qgSEec1BktzWCF_iE=w1440-h826)
+
+Ideally we'd have images filtered in the background, but most ppl won't upload an image for a quick meetup
+
+Create a Meetup / Meetup detail view
+![](https://lh6.googleusercontent.com/eMIRDL2_YrhKlSOxS8Bbr9Kcg5wxIE2F5H8FbvBZe6GP4ib5pG2hmH2TxX1pA3ssUCpMGOe71xSI9D4=w1440-h826)
+
+Overall (i know this is too basic, gotta work on it more)
+![](https://lh4.googleusercontent.com/iNdk9P6NB-zolLAmWVMG1Nb_kn3pG9GopB_2lFyT86N7K0usVxiXIikEkl5099YJSXduXJF_HAWVHdY=w1440-h826-rw)
