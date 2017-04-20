@@ -30,12 +30,12 @@ Summary Card - 1
 
 Summary Card - 2
 
-![](http://img4.imagetitan.com/img.php?image=15_summarycard.png)
+![]http://imgh.us/Summary_Card.png)
 
 Ideally we'd have images filtered in the background, but most ppl won't upload an image for a quick meetup
 
 Create a Meetup / Meetup detail view
-![](http://img4.imagetitan.com/img.php?image=15_createacard.png)
+![](http://imgh.us/Create_a_Card.png)
 
 Overall (i know this is too basic, gotta work on it more)
-![](http://img4.imagetitan.com/img.php?image=15_fullpage.png)
+![](http://imgh.us/Full_Page.png)
