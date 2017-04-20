@@ -30,7 +30,7 @@ Summary Card - 1
 
 Summary Card - 2
 
-![]http://imgh.us/Summary_Card.png)
+![](http://imgh.us/Summary_Card.png)
 
 Ideally we'd have images filtered in the background, but most ppl won't upload an image for a quick meetup
 
