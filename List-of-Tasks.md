@@ -29,10 +29,9 @@ week 7
     * implement search result algorithm
 
 week 8
-* 
 
 week 9
-* 
+
 
 week 10
 deploy & present!
