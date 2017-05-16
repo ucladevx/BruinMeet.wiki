@@ -26,18 +26,26 @@ week 6 (friday - internal demo day)
     * prepare to deploy for wk 6 demo
 
 week 7
+* design
+    * design form for filling in elements to create meetup
 * frontend
-    * design review
-        * mobile friendly?
-    * modify as needed
+    * pop-up box for meet up cards
+    * make form for creating event card
+    * make search bar 
+          - either underneath the moving bar
+          - or don't make the "i am looking for" move around
+* backend
+    * gmail authentication for ucla log-in
+    * link requests for create/delete meetups with database
+
+week 8
+* frontend
+    * filter by colors (categories)
 * backend
     * implement sort algorithm
         * sort by time first (default)
         * sort by number of stars
     * implement search result algorithm
-
-week 8
-
 week 9
 
 
