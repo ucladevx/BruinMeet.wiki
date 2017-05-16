@@ -42,10 +42,12 @@ week 8
 * frontend
     * filter by colors (categories)
 * backend
+    * make search work by filtering from database
     * implement sort algorithm
         * sort by time first (default)
         * sort by number of stars
     * implement search result algorithm
+
 week 9
 
 
